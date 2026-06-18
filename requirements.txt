@@ -1,0 +1,17 @@
+langchain
+langchain_community
+langchain-openai
+langchain-experimental
+langchain-classic
+langchain-core
+faiss-cpu
+pypdf
+rank_bm25
+nltk
+spacy
+contractions
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+websocket

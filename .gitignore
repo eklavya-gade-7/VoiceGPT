@@ -1,0 +1,19 @@
+# Secrets — never commit these
+.env
+my_key.py
+
+# Generated audio / output artifacts
+output.wav
+mashup.mp3
+decoded_text.txt
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.DS_Store
